@@ -37,4 +37,5 @@ and the source README. Then run `caboose-kit doctor`.
 Nothing is committed here by hand. When a release PR merges in the source repo,
 its Release workflow tags `vX.Y.Z` there and runs goreleaser. goreleaser then
 creates the matching release in this repository and uploads the archives and
-checksums. Usage and configuration docs live in the source repo's README.
+checksums. Usage and configuration docs live in the source repo's README, which
+needs access to the private repo. `caboose-kit help` lists the commands.
