@@ -19,7 +19,7 @@ Each release has these archives, plus `checksums.txt`:
 On macOS or Linux, for example:
 
 ```sh
-VERSION=0.1.0
+VERSION=0.1.1
 ASSET=caboose-kit_${VERSION}_darwin_arm64.tar.gz
 curl -fsSLO https://github.com/caboose-ai/caboose-kit-releases/releases/download/v${VERSION}/${ASSET}
 curl -fsSLO https://github.com/caboose-ai/caboose-kit-releases/releases/download/v${VERSION}/checksums.txt
@@ -29,13 +29,14 @@ sudo mv caboose-kit /usr/local/bin/
 caboose-kit version
 ```
 
-Each archive holds the `caboose-kit` binary (`caboose-kit.exe` on Windows)
-and the source README. Then run `caboose-kit doctor`.
+Each archive holds the `caboose-kit` binary (`caboose-kit.exe` on Windows),
+the source `README.md` and, from v0.1.1 on, `CHANGELOG.md`. Then run
+`caboose-kit doctor`.
 
 ## How releases get here
 
 Nothing is committed here by hand. When a release PR merges in the source repo,
 its Release workflow tags `vX.Y.Z` there and runs goreleaser. goreleaser then
 creates the matching release in this repository and uploads the archives and
-checksums. Usage and configuration docs live in the source repo's README, which
-needs access to the private repo. `caboose-kit help` lists the commands.
+checksums. For usage and configuration, read the `README.md` that ships inside
+every archive; `caboose-kit help` lists the commands.
