@@ -1,5 +1,9 @@
 # caboose-kit releases
 
+<!-- badges:start -->
+[![version](https://img.shields.io/github/v/release/caboose-ai/caboose-kit-releases?label=version)](https://github.com/caboose-ai/caboose-kit-releases/releases/latest)
+<!-- badges:end -->
+
 Public release binaries for [caboose-kit](https://github.com/caboose-ai/caboose-kit),
 a Go CLI and Claude Code plugin that makes Go repos AI-ready and keeps them
 that way. The source repository is private; this one holds only the
